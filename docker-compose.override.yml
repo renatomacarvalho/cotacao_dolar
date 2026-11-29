@@ -1,0 +1,8 @@
+services:
+  scheduler:
+    volumes:
+      - ./data:/usr/local/airflow/data
+
+  dag-processor:
+    volumes:
+      - ./data:/usr/local/airflow/data
